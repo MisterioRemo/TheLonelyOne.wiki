@@ -1,3 +1,5 @@
+[Черновик сценария](https://github.com/MisterioRemo/misterioremo.github.io/blob/master/TheLonelyOne/scenario_v1.jpg).
+
 ## Сцена 1. Дом
 
 **Время суток**
